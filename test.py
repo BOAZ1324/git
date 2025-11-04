@@ -1,1 +1,1 @@
-print("Hello, World!")
+print("stop the war")
